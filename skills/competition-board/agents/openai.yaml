@@ -1,0 +1,4 @@
+interface:
+  display_name: "竞赛展板设计"
+  short_description: "生成建筑、室内与工业设计竞赛展板，校验 A1 印刷稿并导出分享图"
+  default_prompt: "使用 $competition-board 全自动创作一张建筑学竞赛展板，包含主视觉、平剖面、中文标注和 A1 印刷文件。"
